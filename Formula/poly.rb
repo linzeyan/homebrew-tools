@@ -4,20 +4,20 @@
 class Poly < Formula
   desc "Lint and format CLI for 30+ languages, shared with the poly VSCode extension"
   homepage "https://github.com/linzeyan/vscode-syntax"
-  version "0.21.7"
+  version "0.21.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.7/poly-darwin-x64"
-      sha256 "d84f68eff5059f0941c9891a2ac6a8da16f4a3086cc4e1499989e1e8f7335a56"
+      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.8/poly-darwin-x64"
+      sha256 "36c2a5290f7611a649f2e2c3453480dbd13bbe615a06e254f465b832f18caf34"
 
       def install
         bin.install "poly-darwin-x64" => "poly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.7/poly-darwin-arm64"
-      sha256 "87f6d4000d3b0f7d01332c1e476894433a2ffbe9a29313208392d6a2dd133392"
+      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.8/poly-darwin-arm64"
+      sha256 "c5c26a8e38993ee1325c199199e2d8894fbad777550bda8f1b0c1e5f580a76de"
 
       def install
         bin.install "poly-darwin-arm64" => "poly"
@@ -27,16 +27,16 @@ class Poly < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.7/poly-linux-x64"
-      sha256 "47fe6f7a33d43e26bc9b355de5c94faa2f1719085aa012eede61c2d25821ff39"
+      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.8/poly-linux-x64"
+      sha256 "9527a81816d0cbaad858f98364012770ad0d8c546c858cf6cc8b56904d8e8c03"
 
       def install
         bin.install "poly-linux-x64" => "poly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.7/poly-linux-arm64"
-      sha256 "a981f381ebe9a065e86ecf9ffea6d753aefb679c38d8548c58ec9400c08770b9"
+      url "https://github.com/linzeyan/vscode-syntax/releases/download/v0.21.8/poly-linux-arm64"
+      sha256 "e57931d8364ca909bbda1be1c313672535cc6aa74842e5fad4597170a1c81b0a"
 
       def install
         bin.install "poly-linux-arm64" => "poly"
