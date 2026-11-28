@@ -4,20 +4,20 @@
 class Apitool < Formula
   desc "Small, portable Postman-style API client (GUI and CLI)"
   homepage "https://github.com/linzeyan/testing"
-  version "0.163.5"
+  version "0.163.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/testing/releases/download/v0.163.5/apitool-v0.163.5-x86_64-apple-darwin.tar.gz"
-      sha256 "f5254e3a82318fabb7d08d5ec18213b439c6f1d541f77998cea0e63d9c9c448b"
+      url "https://github.com/linzeyan/testing/releases/download/v0.163.6/apitool-v0.163.6-x86_64-apple-darwin.tar.gz"
+      sha256 "97cf1e85355fb71ed29c77e5b6716640ecf99e447f1b66ffeab8778f478e3f68"
 
       def install
         bin.install "apitool", "apitool-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/linzeyan/testing/releases/download/v0.163.5/apitool-v0.163.5-aarch64-apple-darwin.tar.gz"
-      sha256 "e4ecd13aff4b775dcb13b72d750d44ba7b7277b35d480c348bd5019c57f28117"
+      url "https://github.com/linzeyan/testing/releases/download/v0.163.6/apitool-v0.163.6-aarch64-apple-darwin.tar.gz"
+      sha256 "f964c15bdb752354f76cf5c7ac7b67e8a9f4da0626eeac301912754e1e7c4ba6"
 
       def install
         bin.install "apitool", "apitool-cli"
@@ -27,8 +27,8 @@ class Apitool < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/testing/releases/download/v0.163.5/apitool-v0.163.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ce44dfb71b6cf8b651320d663820e5c3dac94ca959b5d2181ef76e14014c2531"
+      url "https://github.com/linzeyan/testing/releases/download/v0.163.6/apitool-v0.163.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "44e1b8ce21a32e9d0def6e38417724afd1557fd195a1270f2d608a76715a08ee"
 
       def install
         bin.install "apitool", "apitool-cli"
