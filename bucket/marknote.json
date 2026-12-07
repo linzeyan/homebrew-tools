@@ -1,12 +1,12 @@
 {
-    "version": "0.9.1",
+    "version": "0.10.0",
     "description": "A modern, local-first WYSIWYG Markdown editor built with Tauri, React, and CodeMirror 6.",
     "homepage": "https://marknote.pages.dev",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Cacao-s/marknote-official/releases/download/v0.9.1/MarkNote_0.9.1_x64-setup.exe#/dl.7z",
-            "hash": "b34ae49ca820643b478742083c49a3e18a92c8a2354dca7809c4c1e9e591c84f"
+            "url": "https://github.com/Cacao-s/marknote-official/releases/download/v0.10.0/MarkNote_0.10.0_x64-setup.exe#/dl.7z",
+            "hash": "c82801cc98644c6bb0c706261ab0ce5364e679de93cec6fa1ad1d4e95da41646"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction Ignore",
