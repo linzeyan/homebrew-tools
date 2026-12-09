@@ -1,4 +1,4 @@
-FORMULAS := formatter ops-cli redis-top-keys-analyzer pm apitool poly gowebp
+FORMULAS := formatter ops-cli redis-top-keys-analyzer pm apitool poly gowebp migrate
 CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker
 SCOOP := litebrowser macshot macshot-offline inputmethodeditor
 
@@ -32,6 +32,10 @@ poly:
 gowebp:
 	@./scripts/update.sh linzeyan/webp-go Formula/gowebp.rb
 	@./scripts/update-scoop.sh linzeyan/webp-go bucket/gowebp.json
+
+migrate:
+	@./scripts/update.sh linzeyan/migrate Formula/migrate.rb
+	@./scripts/update-scoop.sh linzeyan/migrate bucket/migrate.json
 
 rayui:
 	@./scripts/update-cask.sh linzeyan/RayUI Casks/rayui.rb

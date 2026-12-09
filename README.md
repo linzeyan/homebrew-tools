@@ -59,6 +59,7 @@ scoop update ops-cli
 | macshot | | `scoop install linzeyan/macshot` |
 | macshot-offline | | `scoop install linzeyan/macshot-offline` |
 | marknote | `brew install --cask marknote` | `scoop install linzeyan/marknote` |
+| migrate | `brew install migrate` | `scoop install linzeyan/migrate` |
 | ops-cli | `brew install ops-cli` | `scoop install linzeyan/ops-cli` |
 | pm | `brew install pm` | `scoop install linzeyan/pm` |
 | poly | `brew install poly` | `scoop install linzeyan/poly` |
