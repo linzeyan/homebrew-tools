@@ -1,16 +1,16 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "Versioned SQL migrations for Go: batches, rollback and schema diff",
     "homepage": "https://github.com/linzeyan/migrate",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/migrate/releases/download/v0.6.0/migrate-0.6.0-windows-amd64.exe#/migrate.exe",
-            "hash": "419dce0c0e2c3672aec14e77ae3c26c8178a6bef2ff6b28fb641fe295f8f3bfc"
+            "url": "https://github.com/linzeyan/migrate/releases/download/v0.7.0/migrate-0.7.0-windows-amd64.exe#/migrate.exe",
+            "hash": "13a3fee6674f5a78245148311df526bf1b7968426284ace89b6e4285065b55d8"
         },
         "arm64": {
-            "url": "https://github.com/linzeyan/migrate/releases/download/v0.6.0/migrate-0.6.0-windows-arm64.exe#/migrate.exe",
-            "hash": "776203001af12390fba6f7b5997c78549ae9fc987140265801d8de6509320f64"
+            "url": "https://github.com/linzeyan/migrate/releases/download/v0.7.0/migrate-0.7.0-windows-arm64.exe#/migrate.exe",
+            "hash": "33abcd47122c316e559cec7065f5e6a7ee7c85d73d008c1b7f1e214a841ef056"
         }
     },
     "bin": "migrate.exe"
