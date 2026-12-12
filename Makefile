@@ -1,5 +1,5 @@
 FORMULAS := formatter ops-cli redis-top-keys-analyzer pm apitool poly gowebp migrate
-CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker
+CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker viewer
 SCOOP := litebrowser macshot macshot-offline inputmethodeditor
 
 .PHONY: all $(FORMULAS) $(CASKS) $(SCOOP) clean
@@ -72,6 +72,10 @@ macshot-offline:
 
 inputmethodeditor:
 	@./scripts/update-scoop.sh linzeyan/InputMethodEditor bucket/inputmethodeditor.json
+
+viewer:
+	@./scripts/update-cask.sh linzeyan/viewer Casks/viewer.rb
+	@./scripts/update-scoop.sh linzeyan/viewer bucket/viewer.json
 
 clean:
 	@echo "Nothing to clean"

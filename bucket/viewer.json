@@ -1,0 +1,25 @@
+{
+    "version": "0.1.0",
+    "description": "Lightweight, low-memory image viewer",
+    "homepage": "https://linzeyan.github.io/viewer/",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linzeyan/viewer/releases/download/v0.1.0/viewer-0.1.0-windows-x64.exe#/viewer.exe",
+            "hash": "acf54670c84d5bd95d51c77fb130f4e06a7d9c1532555ea0736ab280d45f4ede"
+        },
+        "arm64": {
+            "url": "https://github.com/linzeyan/viewer/releases/download/v0.1.0/viewer-0.1.0-windows-arm64.exe#/viewer.exe",
+            "hash": "cb4d2cd1eb2421d894a74e857d7f38a5525bb547b1a04c2c7146ce700b419050"
+        }
+    },
+    "bin": "viewer.exe",
+    "shortcuts": [
+        [
+            "viewer.exe",
+            "Viewer"
+        ]
+    ],
+    "post_install": "& \"$(Split-Path $dir)\\current\\viewer.exe\" --register",
+    "pre_uninstall": "& \"$dir\\viewer.exe\" --unregister"
+}

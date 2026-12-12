@@ -65,4 +65,5 @@ scoop update ops-cli
 | poly | `brew install poly` | `scoop install linzeyan/poly` |
 | rayui | `brew install --cask rayui` | `scoop install linzeyan/rayui` |
 | redis-top-keys-analyzer | `brew install redis-top-keys-analyzer` | `scoop install linzeyan/redis-top-keys-analyzer` |
+| viewer | `brew install --cask viewer` | `scoop install linzeyan/viewer` |
 | wifidetect | `brew install --cask wifidetect` | |
