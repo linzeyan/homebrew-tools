@@ -50,6 +50,7 @@ scoop update ops-cli
 | apitool | `brew install apitool` | `scoop install linzeyan/apitool` |
 | asdf-gui | `brew install --cask asdf-gui` | `scoop install linzeyan/asdf-gui` |
 | assistant | `brew install --cask assistant` | |
+| critical | `brew install --cask critical` | `scoop install linzeyan/critical` |
 | dbclient | `brew install --cask dbclient` | |
 | fontsmaker | `brew install --cask fontsmaker` | |
 | formatter | `brew install formatter` | |
