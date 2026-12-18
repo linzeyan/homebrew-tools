@@ -1,0 +1,24 @@
+{
+    "version": "0.164.0",
+    "description": "Small, portable Postman-style API client, GPUI edition",
+    "homepage": "https://github.com/linzeyan/testing",
+    "license": "Unknown",
+    "notes": [
+        "apitool-gpui updates itself in place, which bypasses Scoop.",
+        "Set Settings > Updates to \"never\" and upgrade with: scoop update apitool-gpui",
+        "apitool-cli comes with the egui edition: scoop install linzeyan/apitool"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linzeyan/testing/releases/download/v0.164.0/apitool-gpui-v0.164.0-x86_64-pc-windows-msvc.zip",
+            "hash": "772d0f3851f8b2e71363ea7cd9400222210d058028ed6da2c3e45a44ffe247f4"
+        }
+    },
+    "shortcuts": [
+        [
+            "apitool-gpui.exe",
+            "apitool-gpui"
+        ]
+    ],
+    "persist": "workspace"
+}

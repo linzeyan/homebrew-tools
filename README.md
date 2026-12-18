@@ -48,6 +48,7 @@ scoop update ops-cli
 | Name | Homebrew | Scoop |
 |---|---|---|
 | apitool | `brew install apitool` | `scoop install linzeyan/apitool` |
+| apitool-gpui | `brew install apitool-gpui` | `scoop install linzeyan/apitool-gpui` |
 | asdf-gui | `brew install --cask asdf-gui` | `scoop install linzeyan/asdf-gui` |
 | assistant | `brew install --cask assistant` | |
 | critical | `brew install --cask critical` | `scoop install linzeyan/critical` |
