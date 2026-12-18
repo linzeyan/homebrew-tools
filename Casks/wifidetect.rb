@@ -1,6 +1,6 @@
 cask "wifidetect" do
-  version "1.0.0"
-  sha256 "d2f76f10e6dcf52dbb47827d1985cf3c5b6047dfacbd6657cb110ee2c50a7ee7"
+  version "1.1.0"
+  sha256 "b65da35a54a6aa68b4cc045b6942decb4d40157000f42c30f28a471bf0ef5912"
 
   url "https://github.com/linzeyan/WiFiDetect/releases/download/v#{version}/WiFiDetect.zip"
   name "WiFiDetect"
