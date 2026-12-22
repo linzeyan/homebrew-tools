@@ -1,5 +1,5 @@
 FORMULAS := formatter ops-cli redis-top-keys-analyzer pm apitool apitool-gpui poly gowebp migrate
-CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker viewer critical
+CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker viewer critical critical-gpui
 SCOOP := litebrowser macshot macshot-offline inputmethodeditor
 
 .PHONY: all $(FORMULAS) $(CASKS) $(SCOOP) clean
@@ -84,6 +84,10 @@ viewer:
 critical:
 	@./scripts/update-cask.sh linzeyan/critical Casks/critical.rb
 	@./scripts/update-scoop.sh linzeyan/critical bucket/critical.json
+
+critical-gpui:
+	@./scripts/update-cask.sh linzeyan/critical Casks/critical-gpui.rb
+	@./scripts/update-scoop.sh linzeyan/critical bucket/critical-gpui.json
 
 clean:
 	@echo "Nothing to clean"

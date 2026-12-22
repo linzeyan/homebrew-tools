@@ -52,6 +52,7 @@ scoop update ops-cli
 | asdf-gui | `brew install --cask asdf-gui` | `scoop install linzeyan/asdf-gui` |
 | assistant | `brew install --cask assistant` | |
 | critical | `brew install --cask critical` | `scoop install linzeyan/critical` |
+| critical-gpui | `brew install --cask critical-gpui` | `scoop install linzeyan/critical-gpui` |
 | dbclient | `brew install --cask dbclient` | |
 | fontsmaker | `brew install --cask fontsmaker` | |
 | formatter | `brew install formatter` | |
