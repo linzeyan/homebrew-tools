@@ -1,0 +1,27 @@
+{
+    "version": "0.1.0",
+    "description": "Terminal for Windows desktops without a GPU (VDI): draws on the CPU, opens WSL and PowerShell",
+    "homepage": "https://linzeyan.github.io/VDITerm/",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "VDITerm updates itself in place, which bypasses Scoop.",
+        "Turn off 自動更新 in its settings and upgrade with: scoop update vditerm"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linzeyan/VDITerm/releases/download/v0.1.0/vditerm-0.1.0-windows-amd64.zip",
+            "hash": "98340f3fbea430b58c111d52ba6bf0907a4b1411d1fbeb551e7351c455a42bbc"
+        }
+    },
+    "post_install": "if (Test-Path \"$persist_dir\\settings.txt\") { Copy-Item \"$persist_dir\\settings.txt\" \"$dir\\settings.txt\" -Force }",
+    "pre_uninstall": [
+        "New-Item -ItemType Directory -Force $persist_dir | Out-Null",
+        "Copy-Item \"$dir\\settings.txt\" $persist_dir -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "VDITerm.exe",
+            "VDITerm"
+        ]
+    ]
+}
