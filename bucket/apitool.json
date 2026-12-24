@@ -1,5 +1,5 @@
 {
-    "version": "0.164.1",
+    "version": "0.165.0",
     "description": "Small, portable Postman-style API client (GUI and CLI)",
     "homepage": "https://github.com/linzeyan/testing",
     "license": "Unknown",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/testing/releases/download/v0.164.1/apitool-v0.164.1-x86_64-pc-windows-msvc.zip",
-            "hash": "c618f7887af46ac022626a467e1d39440340e55dc6f83b92cacd868469d32ba9"
+            "url": "https://github.com/linzeyan/testing/releases/download/v0.165.0/apitool-v0.165.0-x86_64-pc-windows-msvc.zip",
+            "hash": "a6452e164c26a73acff17886e31f5882a05b5fc73ed9630188923a6258209bb6"
         }
     },
     "bin": "apitool-cli.exe",
