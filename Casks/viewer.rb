@@ -1,6 +1,6 @@
 cask "viewer" do
-  version "0.1.0"
-  sha256 "1d20cf43ed20fa0e1ed3d7e4627f39b6d3ab78b1585d0d75ce7e5ea83160482c"
+  version "0.2.0"
+  sha256 "9ebaaaef128a644bbf5f83c029bf5bcc9e388f23d09f70fe8a7fbcb073ad5bff"
 
   url "https://github.com/linzeyan/viewer/releases/download/v#{version}/Viewer-#{version}-macos-arm64.zip"
   name "Viewer"
