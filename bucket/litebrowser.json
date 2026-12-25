@@ -1,5 +1,5 @@
 {
-    "version": "0.3.2",
+    "version": "0.4.0",
     "description": "Lightweight tabbed browser for low-memory Windows/VDI, built on Edge WebView2",
     "homepage": "https://github.com/linzeyan/LiteBrowser",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/LiteBrowser/releases/download/v0.3.2/LiteBrowser-windows-x64.zip",
-            "hash": "1ca76dffd0d5f6066d741034c49701f34f80614ca7eb6ac7fc3424c534cd6fc8"
+            "url": "https://github.com/linzeyan/LiteBrowser/releases/download/v0.4.0/LiteBrowser-windows-x64.zip",
+            "hash": "1b246ac3df79d28340c924378dba00f47f726b83c9cbe39b79264cce0deccb72"
         }
     },
     "shortcuts": [
