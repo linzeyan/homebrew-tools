@@ -1,5 +1,5 @@
 {
-    "version": "0.8.1",
+    "version": "0.9.0",
     "description": "Chinese IME for Windows (Zhuyin/Bopomofo, Pinyin, Shuangpin) built on libchewing",
     "homepage": "https://github.com/linzeyan/InputMethodEditor",
     "license": "GPL-3.0-only",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/InputMethodEditor/releases/download/v0.8.1/InputMethodEditor.msi#/InputMethodEditor.msi_",
-            "hash": "4b556a516c85dad39dc0ef0b1fb21b12a4c1c6424845c1f496eb1ac85a82b162"
+            "url": "https://github.com/linzeyan/InputMethodEditor/releases/download/v0.9.0/InputMethodEditor.msi#/InputMethodEditor.msi_",
+            "hash": "c3920c971b2b082a3d46d5d2167749b1523490c3df812710738052a59fb2c08b"
         }
     },
     "installer": {
