@@ -1,6 +1,6 @@
 cask "fontsmaker" do
-  version "0.2.0"
-  sha256 "ac49aa838aeaccaace17fcd1bde3068112644b624096d2cd9022dd10e69b757f"
+  version "0.2.1"
+  sha256 "ca9b9819749228f88279d0bb59252ad71479ba2356058f3a75b7b414c7324192"
 
   url "https://github.com/linzeyan/FontsMaker/releases/download/v#{version}/FontsMaker-#{version}-macos-universal.zip"
   name "FontsMaker"
