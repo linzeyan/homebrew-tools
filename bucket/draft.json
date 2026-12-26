@@ -1,0 +1,20 @@
+{
+    "version": "0.1.1",
+    "description": "Read a SQL schema as an ER diagram you can pan, zoom and edit",
+    "homepage": "https://draft-4w0.pages.dev/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linzeyan/draft/releases/download/v0.1.1/draft-0.1.1-windows-x86_64.zip",
+            "hash": "37c3d6e5b568c0415045d6bf7e63fa8e0d1df08943a5acb3b746d96c88db0408",
+            "extract_dir": "draft-0.1.1-windows-x86_64"
+        }
+    },
+    "bin": "draft.exe",
+    "shortcuts": [
+        [
+            "draft-app.exe",
+            "draft"
+        ]
+    ]
+}
