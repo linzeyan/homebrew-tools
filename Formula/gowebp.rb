@@ -4,20 +4,20 @@
 class Gowebp < Formula
   desc "Pure-Go WebP encoder CLI"
   homepage "https://github.com/linzeyan/webp-go"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-darwin-amd64"
-      sha256 "f9b68e550b5b86a6c309e62a5cddf6606b190e7d47661cc571f955b4a6e81071"
+      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-darwin-amd64"
+      sha256 "5bc600a9d36bf946b07ddd7803037f5ac20f20a223de61e22a40eb5342281a10"
 
       def install
         bin.install "gowebp-v#{version}-darwin-amd64" => "gowebp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-darwin-arm64"
-      sha256 "e3cff3a256766a62c597923d91f4d8b995e5e78df7a8b2ff429d976fac070374"
+      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-darwin-arm64"
+      sha256 "bcdfc822b8f6da238f95f032106b6521b603d6ebc3373ad398ac99c3c1fb2a78"
 
       def install
         bin.install "gowebp-v#{version}-darwin-arm64" => "gowebp"
@@ -27,16 +27,16 @@ class Gowebp < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-linux-amd64"
-      sha256 "825e23ea6a56d1a4802e54584a18337a8c273ac8bd8106fda6e30db90fe07f17"
+      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-linux-amd64"
+      sha256 "4d1288c80d5bfce77ce4cd017895cb8386283ec4efcee2c54f389d95cecabd7f"
 
       def install
         bin.install "gowebp-v#{version}-linux-amd64" => "gowebp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-linux-arm64"
-      sha256 "5ac4d647e9a007ecd33defa707b208dba3020b271eae7ea6867113c9e39c1318"
+      url "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-linux-arm64"
+      sha256 "c7f1f8aafc34c4b2e2c0a32756d1e73e694f55596e7db7d8168b3e16a56979eb"
 
       def install
         bin.install "gowebp-v#{version}-linux-arm64" => "gowebp"

@@ -1,16 +1,16 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "Pure-Go WebP encoder CLI",
     "homepage": "https://github.com/linzeyan/webp-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-windows-amd64.exe#/gowebp.exe",
-            "hash": "13f14d558bef578e302334f05fac9027f077b79ddc0f8d1bc13faf5062cfff7b"
+            "url": "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-windows-amd64.exe#/gowebp.exe",
+            "hash": "ce739125ff3689c164b49bac4284c74ce84d6ecfcffd1528b27858b87ecabcc3"
         },
         "arm64": {
-            "url": "https://github.com/linzeyan/webp-go/releases/download/v0.1.2/gowebp-v0.1.2-windows-arm64.exe#/gowebp.exe",
-            "hash": "7b7b3a542049b57aa427fc709bb27d74ee655e8e58ae6b3059c2f351596de290"
+            "url": "https://github.com/linzeyan/webp-go/releases/download/v0.1.3/gowebp-v0.1.3-windows-arm64.exe#/gowebp.exe",
+            "hash": "547e97cc468002864a7bf42527b7f3dcf53e21c4c30ad70b8d50076ed4fa70ed"
         }
     },
     "bin": "gowebp.exe"
