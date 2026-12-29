@@ -70,7 +70,7 @@ scoop update ops-cli
 | rayui | `brew install --cask rayui` | `scoop install linzeyan/rayui` |
 | redis-top-keys-analyzer | `brew install redis-top-keys-analyzer` | `scoop install linzeyan/redis-top-keys-analyzer` |
 | vditerm | | `scoop install linzeyan/vditerm` |
-| viewer | `brew install --cask viewer` | `scoop install linzeyan/viewer` |
+| viewer | | `scoop install linzeyan/viewer` |
 | wifidetect | `brew install --cask wifidetect` | |
 
 ## Sponsor

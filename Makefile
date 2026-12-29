@@ -1,6 +1,6 @@
 FORMULAS := formatter ops-cli redis-top-keys-analyzer pm apitool apitool-gpui poly gowebp migrate
-CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker viewer critical critical-gpui draft
-SCOOP := litebrowser macshot macshot-offline inputmethodeditor vditerm
+CASKS := rayui asdf-gui assistant marknote dbclient wifidetect fontsmaker critical critical-gpui draft
+SCOOP := litebrowser macshot macshot-offline inputmethodeditor vditerm viewer
 
 .PHONY: all $(FORMULAS) $(CASKS) $(SCOOP) clean
 
@@ -81,7 +81,6 @@ vditerm:
 	@./scripts/update-scoop.sh linzeyan/VDITerm bucket/vditerm.json
 
 viewer:
-	@./scripts/update-cask.sh linzeyan/viewer Casks/viewer.rb
 	@./scripts/update-scoop.sh linzeyan/viewer bucket/viewer.json
 
 critical:
