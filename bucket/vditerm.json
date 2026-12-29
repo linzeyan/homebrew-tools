@@ -1,5 +1,5 @@
 {
-    "version": "0.2.1",
+    "version": "0.4.0",
     "description": "Terminal for Windows desktops without a GPU (VDI): draws on the CPU, opens WSL and PowerShell",
     "homepage": "https://linzeyan.github.io/VDITerm/",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/VDITerm/releases/download/v0.2.1/vditerm-0.2.1-windows-amd64.zip",
-            "hash": "ede7e906250465ab442326fc66ba2805d83070a961a3f058175ef9b0ed5cb1fd"
+            "url": "https://github.com/linzeyan/VDITerm/releases/download/v0.4.0/vditerm-0.4.0-windows-amd64.zip",
+            "hash": "4712f0fa59f9c57ee28b2ec34e2b88d156f9ad99299a8b62289d36f4513a7f89"
         }
     },
     "post_install": "if (Test-Path \"$persist_dir\\settings.txt\") { Copy-Item \"$persist_dir\\settings.txt\" \"$dir\\settings.txt\" -Force }",
