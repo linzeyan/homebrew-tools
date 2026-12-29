@@ -1,6 +1,6 @@
 cask "assistant" do
-  version "0.6.1"
-  sha256 "83737ad6b3381e792908d52370cf35184ef85fb6b82882e9509b50b215d006c6"
+  version "0.7.0"
+  sha256 "8f761728b94104899cfeacf7044ad7c79150a88dd9b1d06ec75b879628c6b99f"
 
   url "https://github.com/linzeyan/assistant/releases/download/v#{version}/Assistant.app.zip"
   name "Assistant"
