@@ -1,16 +1,16 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.1",
     "description": "Design a truss bridge, then drive a truck over it",
     "homepage": "https://linzeyan.github.io/critical/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/critical/releases/download/v0.4.0/critical-0.4.0-windows-x64.exe#/critical.exe",
-            "hash": "29b6ea7bdefff61f6521381520118918f491085996429252467e8cac1c49385c"
+            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.1/critical-0.5.1-windows-x64.exe#/critical.exe",
+            "hash": "029994a0ffb1ea097e9a82aeb42c872421f8de7a2f6b4342b50ed368012d3166"
         },
         "arm64": {
-            "url": "https://github.com/linzeyan/critical/releases/download/v0.4.0/critical-0.4.0-windows-arm64.exe#/critical.exe",
-            "hash": "d217dacd54595a09d777226622714aa6fcd6a73bc607c827c4c93fdefa2be548"
+            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.1/critical-0.5.1-windows-arm64.exe#/critical.exe",
+            "hash": "93f82dd8b2fdb3604cf4cf70c0c2fd4a5335ab128567936a0597ae7f1b9b18a2"
         }
     },
     "bin": "critical.exe",
