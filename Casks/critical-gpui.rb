@@ -1,6 +1,6 @@
 cask "critical-gpui" do
-  version "0.4.0"
-  sha256 "4d7461c73d243c34903f204aa9e2dc314d1ff7af8352740cdae623eea56e2311"
+  version "0.5.1"
+  sha256 "1153eed3f5940d97f198e2bc020e77c33cf1d94551be7610e9a577ff06a27ddc"
 
   url "https://github.com/linzeyan/critical/releases/download/v#{version}/Critical-gpui-#{version}-macos-universal.zip"
   name "Critical gpui"
