@@ -1,16 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Lightweight, low-memory image viewer",
     "homepage": "https://linzeyan.github.io/viewer/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/viewer/releases/download/v0.2.0/viewer-0.2.0-windows-x64.exe#/viewer.exe",
-            "hash": "55326abb42a694b2ab62f2f9221e9d3c2e6f19811146c581e65cbdb5f4d23a0b"
-        },
-        "arm64": {
-            "url": "https://github.com/linzeyan/viewer/releases/download/v0.2.0/viewer-0.2.0-windows-arm64.exe#/viewer.exe",
-            "hash": "201e64accb5255686d28163f7c7d7c48473cc7df86dc7a3087511d13fe3857ca"
+            "url": "https://github.com/linzeyan/viewer/releases/download/v0.3.0/viewer-0.3.0-windows-x64.exe#/viewer.exe",
+            "hash": "42f5aea8a0ad3db5d14500c8406071456ca681ca650209724bc8e7f5efeff207"
         }
     },
     "bin": "viewer.exe",
