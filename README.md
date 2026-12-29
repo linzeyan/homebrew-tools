@@ -71,6 +71,7 @@ scoop update ops-cli
 | redis-top-keys-analyzer | `brew install redis-top-keys-analyzer` | `scoop install linzeyan/redis-top-keys-analyzer` |
 | vditerm | | `scoop install linzeyan/vditerm` |
 | viewer | | `scoop install linzeyan/viewer` |
+| vm | | `scoop install linzeyan/vm` |
 | wifidetect | `brew install --cask wifidetect` | |
 
 ## Sponsor

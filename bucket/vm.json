@@ -1,0 +1,18 @@
+{
+    "version": "0.1.0",
+    "description": "Ubuntu machines on Windows without admin rights, for PCs that cannot have WSL",
+    "homepage": "https://linzeyan.github.io/vm/",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "vm updates itself in place, which bypasses Scoop.",
+        "Turn that off with: vm update off, and upgrade with: scoop update vm",
+        "Your machines are in .local\\share\\vm in your user folder. Uninstalling vm leaves them there: delete them first with: vm rm NAME"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linzeyan/vm/releases/download/v0.1.0/vm-0.1.0-windows-amd64.zip",
+            "hash": "0b867ed74b22a1a42de64379f574b67c4bc87d7b4fdad60d3c9f39a3e77f0bd7"
+        }
+    },
+    "bin": "vm.exe"
+}
