@@ -1,5 +1,5 @@
 {
-    "version": "0.166.0",
+    "version": "0.166.1",
     "description": "Small, portable Postman-style API client, GPUI edition",
     "homepage": "https://github.com/linzeyan/testing",
     "license": "Unknown",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/testing/releases/download/v0.166.0/apitool-gpui-v0.166.0-x86_64-pc-windows-msvc.zip",
-            "hash": "0476a1de4f465d8db02c574abc6a9c4133cd855c187e03eb65d9dbcd82b258fd"
+            "url": "https://github.com/linzeyan/testing/releases/download/v0.166.1/apitool-gpui-v0.166.1-x86_64-pc-windows-msvc.zip",
+            "hash": "182ea140b45f85a0feb158c74f9dd1d51b7f5e854dd8b86b2e75de9fb772311a"
         }
     },
     "shortcuts": [
