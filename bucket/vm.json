@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.1",
     "description": "Linux machines on Windows without admin rights, for PCs that cannot have WSL",
     "homepage": "https://linzeyan.github.io/vm/",
     "license": "GPL-3.0-only",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/vm/releases/download/v0.2.0/vm-0.2.0-windows-amd64.zip",
-            "hash": "b459efc5c3d980a37cb573a0bbf2aca233dab03f342e0998ac48aeedb03b83bd"
+            "url": "https://github.com/linzeyan/vm/releases/download/v0.3.1/vm-0.3.1-windows-amd64.zip",
+            "hash": "b91f2950165a13ac8ca361c6aa6206a56b3f44b0c0d9e395bf378756d22b5491"
         }
     },
     "bin": "vm.exe"
