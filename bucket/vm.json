@@ -1,6 +1,6 @@
 {
     "version": "0.2.0",
-    "description": "Ubuntu machines on Windows without admin rights, for PCs that cannot have WSL",
+    "description": "Linux machines on Windows without admin rights, for PCs that cannot have WSL",
     "homepage": "https://linzeyan.github.io/vm/",
     "license": "GPL-3.0-only",
     "notes": [
