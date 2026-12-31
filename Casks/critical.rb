@@ -1,6 +1,6 @@
 cask "critical" do
-  version "0.5.1"
-  sha256 "f1d3cd86b9e8c3a58c8039c2669e97ca52eaad8a2f52958dcb95d13920a02c03"
+  version "0.5.2"
+  sha256 "84084357ad4c7e028298966e8b1a6654ee19430d050327be0cf2aa5435b2b485"
 
   url "https://github.com/linzeyan/critical/releases/download/v#{version}/Critical-#{version}-macos-universal.zip"
   name "Critical"
