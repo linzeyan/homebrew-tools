@@ -1,16 +1,16 @@
 {
-    "version": "0.5.1",
+    "version": "0.5.2",
     "description": "Design a truss bridge, then drive a truck over it (gpui edition)",
     "homepage": "https://linzeyan.github.io/critical/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.1/critical-gpui-0.5.1-windows-x64.exe#/critical-gpui.exe",
-            "hash": "b03930742d357ff5e86df26905e500ba7b1f5371e8246b0654033ed65aa4c847"
+            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.2/critical-gpui-0.5.2-windows-x64.exe#/critical-gpui.exe",
+            "hash": "45038e03862aea98be71738e5b981a7e4d66d542999cbbe212a6d0ba9c588abe"
         },
         "arm64": {
-            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.1/critical-gpui-0.5.1-windows-arm64.exe#/critical-gpui.exe",
-            "hash": "1f47aee357d884f95b0fee9397e5c36962278dc8e0957417b838f9a454d52ff8"
+            "url": "https://github.com/linzeyan/critical/releases/download/v0.5.2/critical-gpui-0.5.2-windows-arm64.exe#/critical-gpui.exe",
+            "hash": "3bdad9c8932711cb7642c8450e399fb9f913a6019b3f21af6b3be01923e12a3e"
         }
     },
     "bin": "critical-gpui.exe",
