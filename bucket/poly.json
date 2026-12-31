@@ -1,16 +1,16 @@
 {
-    "version": "0.22.0",
+    "version": "0.22.2",
     "description": "Lint and format CLI for 30+ languages, shared with the poly VSCode extension",
     "homepage": "https://github.com/linzeyan/vscode-syntax",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linzeyan/vscode-syntax/releases/download/v0.22.0/poly-win32-x64.exe#/poly.exe",
-            "hash": "aecb4dcffa54631134b536b5fc778346e4054bf39559ec0b439547b5387b10e9"
+            "url": "https://github.com/linzeyan/vscode-syntax/releases/download/v0.22.2/poly-win32-x64.exe#/poly.exe",
+            "hash": "7b5626b5684df4fc2f4ed61c27aaf626a9a0a307d2fcbd4761b5364b36a69b93"
         },
         "arm64": {
-            "url": "https://github.com/linzeyan/vscode-syntax/releases/download/v0.22.0/poly-win32-arm64.exe#/poly.exe",
-            "hash": "c586eb16fbe6710c5beeb6517f23b8cbf9a53b51561d41b1c1792bfe2c88d363"
+            "url": "https://github.com/linzeyan/vscode-syntax/releases/download/v0.22.2/poly-win32-arm64.exe#/poly.exe",
+            "hash": "3bb7eb4078c4c3c5d216a29c4b678381f0b8be86b515bdd22b5aa23928e3cb9c"
         }
     },
     "bin": "poly.exe"
