@@ -4,20 +4,20 @@
 class ApitoolGpui < Formula
   desc "Small, portable Postman-style API client, GPUI edition"
   homepage "https://github.com/linzeyan/testing"
-  version "0.166.1"
+  version "0.167.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/testing/releases/download/v0.166.1/apitool-gpui-v0.166.1-x86_64-apple-darwin.tar.gz"
-      sha256 "4cbb8c0878d0d6d6a45b40f015aeec5a974f4965d688d6e623fc77d502718a89"
+      url "https://github.com/linzeyan/testing/releases/download/v0.167.1/apitool-gpui-v0.167.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8db14b1b36913a1aec82e98dfb7da0d508b3ed9a2da2272af4c9f177d984c079"
 
       def install
         bin.install "apitool-gpui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/linzeyan/testing/releases/download/v0.166.1/apitool-gpui-v0.166.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a64656d08b2d88eb648374f2abff0c950e110ad04e214274421acaa2ce42f9b4"
+      url "https://github.com/linzeyan/testing/releases/download/v0.167.1/apitool-gpui-v0.167.1-aarch64-apple-darwin.tar.gz"
+      sha256 "6e17efeddbb9ab79933fc3ba40a5cbe36de20240ef986a667c4f7d7888862632"
 
       def install
         bin.install "apitool-gpui"
@@ -27,8 +27,8 @@ class ApitoolGpui < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/linzeyan/testing/releases/download/v0.166.1/apitool-gpui-v0.166.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "89a95ca1de95a67ba3c655ae7afed7097133f4a27b3a3bdce3681da9529af0d8"
+      url "https://github.com/linzeyan/testing/releases/download/v0.167.1/apitool-gpui-v0.167.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ce4db10003929af60ac04466ef8101d8377d5a9f1a75fac6af2aeff96533672"
 
       def install
         bin.install "apitool-gpui"
