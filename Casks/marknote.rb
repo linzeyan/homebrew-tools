@@ -1,6 +1,6 @@
 cask "marknote" do
-  version "0.10.0"
-  sha256 "43c4e2d1b242de19bd2618d7bda1b1916f356e9fc281621277168f2d4b2ea888"
+  version "0.11.0"
+  sha256 "90f3a49a72ae007f0cefcf617a70edc23b87d0997d947719ed1e48c6c97a8276"
 
   url "https://github.com/Cacao-s/marknote-official/releases/download/v#{version}/MarkNote_aarch64.app.tar.gz"
   name "marknote"
